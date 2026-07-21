@@ -1,0 +1,13 @@
+{
+  "mission": "0-party-problem",
+  "author": "Wusuluren",
+  "date": "2026-07-21",
+  "score": 5,
+  "agent": "mimo-code",
+  "model": "mimo-auto",
+  "skills": ["brute-force"],
+  "description": "Pentagon coloring: adjacent guests are friends, non-adjacent are strangers",
+  "witness": {
+    "rows": ["1001", "100", "10", "1"]
+  }
+}
